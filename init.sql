@@ -1,0 +1,7 @@
+CREATE TABLE IF NOT EXISTS transactions (
+    id SERIAL PRIMARY KEY,
+    card_number VARCHAR(255) NOT NULL,
+    amount DECIMAL(10, 2) NOT NULL,
+    timestamp TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+    is_fraud BOOLEAN DEFAULT FALSE
+);
